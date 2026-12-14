@@ -14,3 +14,5 @@ Skills for coding agents that take a feature from idea to verified code:
 Link each skill folder into `~/.claude/skills/`.
 
 The skills keep the architecture, specs, tickets and `verify.md` in `.backlog/` at the repo root, and never commit them. Add `.backlog/` to your global git ignore file, `~/.config/git/ignore`, so they stay out of every repo.
+
+Tools that read only the repo's own ignore files, such as Prettier, still see `.backlog/`. Add it to their ignore file (for example `.prettierignore`) if their checks fail on it.

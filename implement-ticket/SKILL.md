@@ -11,7 +11,7 @@ Build one ticket in this session, then stop.
 4. Change an existing test only when the ticket changes the behaviour it covers.
 5. Re-read your diff and remove what the ticket does not need: comments that narrate the code, dead code, guards for cases that cannot happen, unrelated edits.
 6. Run the repo's check commands until they pass. Then try each "Done when" line yourself, in the running app where that applies.
-7. Keep `.backlog/verify.md` true: add how an agent reaches and drives what this ticket built.
+7. Keep the verify guide true (`.backlog/verify.md`, or the one `AGENTS.md` names): add how an agent reaches and drives what this ticket built.
 8. Add a `## Result` section to the ticket: what you built, the choices you made, where it differs from the ticket and why, and what later tickets need to know.
 9. Commit on the current branch, with the ticket number in the subject. If you are on the default branch, make a work branch first. Using this skill is the user's request to commit locally; leave pushing to them.
 10. Leave the ticket unticked. A separate `verify-ticket` session ticks it.
