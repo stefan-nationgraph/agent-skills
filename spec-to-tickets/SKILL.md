@@ -3,7 +3,7 @@ name: spec-to-tickets
 description: Break an agreed spec into a backlog of small tickets that a coding agent can build one at a time. Use when a spec is agreed and the user wants tickets, a backlog or a breakdown.
 ---
 
-Break the spec into tickets, so that finishing every ticket finishes the spec. Read the spec, the technical design and any spike results first, from `.backlog/specs/<short-name>/`.
+Break the spec into tickets, so that finishing every ticket finishes the spec. Read the spec and its spike results in `.backlog/specs/<short-name>/`, and the technical design (the spec's own section, or `.backlog/architecture.md`) first.
 
 ## How to slice
 

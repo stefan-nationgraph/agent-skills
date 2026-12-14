@@ -5,7 +5,7 @@ description: Turn an idea into an agreed spec through research and an interview 
 
 Turn the user's idea into a spec they have agreed to. Write every document in plain English with short sentences.
 
-Planning files live in `.backlog/` at the repo root, which git ignores on this machine: specs in `.backlog/specs/<short-name>/`, tickets in `.backlog/tickets/`, and how to run the app in `.backlog/verify.md`. Never commit them, and never link them from tracked files such as `AGENTS.md`.
+Planning files live in `.backlog/` at the repo root, which git ignores on this machine: the project's architecture in `.backlog/architecture.md`, specs with their research and spikes in `.backlog/specs/<short-name>/`, tickets in `.backlog/tickets/`, and how to run the app in `.backlog/verify.md`. Never commit them, and never link them from tracked files such as `AGENTS.md`.
 
 Match the effort to the change. If it fits in one ticket, skip the spec and write that ticket in the `spec-to-tickets` format.
 
@@ -43,7 +43,7 @@ Describe behaviour and decisions here, and keep technical detail for the design.
 
 ## 5. Agree the technical design
 
-Settle it with the same interview and the same tests. For a new project, write `architecture.md` in the spec's folder. For a feature in an existing codebase, add a "Technical design" section to the spec that covers what changes.
+Settle it with the same interview and the same tests. For a new project, write `.backlog/architecture.md`; it covers the whole project and outlives this spec. For a feature in an existing codebase, add a "Technical design" section to the spec that covers what changes.
 
 Every design covers:
 

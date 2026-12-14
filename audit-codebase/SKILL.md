@@ -14,7 +14,7 @@ Agents make large refactors cheap. A restructuring that would take a person week
 
 ## What to look for
 
-Read the technical design (linked from `.backlog/tickets/README.md`) and `AGENTS.md` first, then the code.
+Read `.backlog/architecture.md` (or the technical design linked from `.backlog/tickets/README.md`) and `AGENTS.md` first, then the code.
 
 - **One thing done several ways:** two patterns for the same job, near-duplicate helpers, copied logic. Name the one to keep.
 - **Code that could disappear:** dead code, unused dependencies, wrappers that only pass through, flags and modes nobody uses, guards for cases that cannot happen.
