@@ -3,7 +3,7 @@ name: spec-to-tickets
 description: Break an agreed spec into a backlog of small tickets that a coding agent can build one at a time. Use when a spec is agreed and the user wants tickets, a backlog or a breakdown.
 ---
 
-Break the spec into tickets, so that finishing every ticket finishes the spec. Read the spec and its spike results in `.backlog/specs/<short-name>/`, and the technical design (the spec's own section, or `.backlog/architecture.md`) first.
+Break the spec into tickets, so that finishing every ticket finishes the spec. Read the spec, its mockups and its spike results in `.backlog/specs/<short-name>/`, and the technical design (the spec's own section, or `.backlog/architecture.md`) first.
 
 ## How to slice
 
@@ -11,6 +11,7 @@ Break the spec into tickets, so that finishing every ticket finishes the spec. R
 - **One session each.** Size is the agent context a ticket needs, reading included: S is under 100k tokens, M is 100k to 200k, L is 200k to 300k. Split anything larger. Aim for S and M: use L only when the work cannot be split into parts that can each be proven on their own.
 - **Order.** Follow the spec's build plan step by step. The first ticket makes the check command and the app run, and starts `.backlog/verify.md`: how an agent starts the app, drives a feature and cleans up. Put risky work early. Each ticket lists the tickets it depends on.
 - **Acceptance.** End each step with a ticket that runs the step's "done when" on the real build and fixes what breaks.
+- **Mockups.** A ticket that builds a screen from the mockup lists that screen's screenshot under "Read first", and one "Done when" line says the screen matches it in layout, wording and flow.
 - **Open decisions.** A decision that needs the app to exist goes to the ticket that can test it, with the doc where the answer gets recorded.
 
 ## Ticket format
